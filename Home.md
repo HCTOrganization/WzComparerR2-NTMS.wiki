@@ -9,4 +9,4 @@ WzComparerR2-JMS 和 WzComparerR2-NTMS 具備以下特性：
 - [[下載JMS客戶端]] （WzComparerR2-JMS限定）
 - [[紙娃娃模擬]]
 - [[翻譯]]
-- [[比對功能]]
+- [[比較功能]]
